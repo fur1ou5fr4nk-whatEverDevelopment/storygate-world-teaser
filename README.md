@@ -1,6 +1,14 @@
 # StoryGate.world teaser
 
-Static GitHub Pages site for storygate.world.
+GitHub Pages serves the teaser and the public entry pages on storygate.world.
+
+| Entry | What opens |
+| --- | --- |
+| [Creator Studio](https://storygate.world/studio/) | Redirects to StoryGate’s Firebase-hosted founder sign-in. |
+| [Rice Paddy](https://storygate.world/gate/rice-paddy/) | Opens the published guest Story inside the website. |
+| `/gate/?story=<slug>` | Opens another approved Story by its Gate slug. |
+
+The platform has its own release history. Approving a Story in Studio updates its existing Gate without a Pages deployment.
 
 ## Local preview
 
