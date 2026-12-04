@@ -1,6 +1,6 @@
 # StoryGate public-release boundary
 
-This repository is the sole deployable source for `storygate.world`.
+This repository owns the GitHub Pages teaser and the Studio and Gate entry pages on `storygate.world`. The Creator Studio, guest application and their backend deploy from the separate platform repository.
 
 ## Repository roles
 
