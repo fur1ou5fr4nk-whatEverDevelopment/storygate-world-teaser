@@ -15,7 +15,7 @@ function entry(path) {
 const target = path => entry(path).frame.src;
 
 test("Gates open only the dedicated StoryGate hosting origin", () => {
-  const origin = "https://storygate-world-pilot.web.app/gate/";
+  const origin = "https://studio.storygate.world/gate/";
   assert.equal(target("/gate/rice-paddy/"), origin + "rice-paddy");
   assert.equal(target("/gate/?story=new-story#moment/example"), origin + "new-story#moment/example");
   assert.equal(target("/gate/?story=https://example.com"), undefined);
@@ -24,7 +24,7 @@ test("Gates open only the dedicated StoryGate hosting origin", () => {
 test("Only the selected guest frame can set the published browser title", () => {
   const { frame, document, message } = entry("/gate/rice-paddy/");
   const source = frame.contentWindow;
-  const origin = "https://storygate-world-pilot.web.app";
+  const origin = "https://studio.storygate.world";
   const data = { type: "storygate:published-title", gate: "rice-paddy", title: "Rice Paddy" };
   message({ source: {}, origin, data });
   message({ source, origin: "https://example.com", data });
